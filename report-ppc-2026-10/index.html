@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#081121">
+<title>מקובקי ממומן אוקטובר</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap">
+<style>
+/* Layout: RTL report — navy brand header, KPI row, per-channel sections, breakdown bars, campaign table. */
+:root{
+  --bg:#f5f7fb; --surface:#ffffff; --surface-2:#eef2f9;
+  --fg:#101a33; --muted:#5b6578; --faint:#8a94a8;
+  --border:#e3e8f1; --border-strong:#d2d9e6;
+  --ink:#081121; --ink-2:#102043;
+  --cyan:#17b8d4; --cyan-soft:#e3f7fb;
+  --violet:#5b3fd6; --violet-soft:#ece8ff;
+  --amber:#ef6a2c; --amber-soft:#fff0e7;
+  --good:#1f9d57; --good-soft:#e5f6ec;
+  --shadow:0 1px 2px rgba(16,26,51,.04),0 8px 24px rgba(16,26,51,.06);
+  --r:16px; --r-sm:11px;
+  --f-head:"Heebo",-apple-system,Segoe UI,sans-serif;
+  --f-body:"Heebo",-apple-system,Segoe UI,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#080c18; --surface:#111a2e; --surface-2:#0d1526;
+  --fg:#e9eefb; --muted:#9aa6c0; --faint:#6b768f;
+  --border:#1e2942; --border-strong:#2a3651;
+  --ink:#0a1324; --ink-2:#13223f;
+  --cyan:#2fd0ea; --cyan-soft:#0e2730;
+  --violet:#9d86ff; --violet-soft:#1e1a3d;
+  --amber:#ff8f54; --amber-soft:#2e1a0f;
+  --good:#45c47d; --good-soft:#102a1c;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#080c18; --surface:#111a2e; --surface-2:#0d1526;
+  --fg:#e9eefb; --muted:#9aa6c0; --faint:#6b768f;
+  --border:#1e2942; --border-strong:#2a3651;
+  --ink:#0a1324; --ink-2:#13223f;
+  --cyan:#2fd0ea; --cyan-soft:#0e2730;
+  --violet:#9d86ff; --violet-soft:#1e1a3d;
+  --amber:#ff8f54; --amber-soft:#2e1a0f;
+  --good:#45c47d; --good-soft:#102a1c;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);line-height:1.55;
+  font-weight:400;-webkit-font-smoothing:antialiased}
+.wrap{max-width:960px;margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 56px}
+[dir=rtl]{direction:rtl}
+.num{font-variant-numeric:tabular-nums;unicode-bidi:plaintext}
+h1,h2,h3{margin:0;text-wrap:balance;font-family:var(--f-head);line-height:1.2}
+
+/* header */
+.masthead{background:linear-gradient(135deg,var(--ink) 0%,var(--ink-2) 70%,#1a2f5e 100%);
+  color:#eaf1ff;border-radius:0 0 26px 26px;position:relative;overflow:hidden;
+  margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px))) calc(-1*max(16px,env(safe-area-inset-right,0px)))}
+.masthead::after{content:"";position:absolute;inset:auto -60px -80px auto;width:320px;height:320px;
+  background:radial-gradient(circle,rgba(33,207,230,.22),transparent 65%);pointer-events:none}
+.masthead::before{content:"";position:absolute;inset:-40px auto auto -40px;width:260px;height:260px;
+  background:radial-gradient(circle,rgba(124,92,255,.20),transparent 65%);pointer-events:none}
+.mast-in{max-width:960px;margin:0 auto;padding:26px max(16px,env(safe-area-inset-left,0px)) 30px;
+  position:relative;z-index:1}
+.brandrow{display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+.logo-chip{background:#fff;border-radius:13px;padding:9px 13px;display:flex;align-items:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.logo-chip img{height:34px;width:auto;display:block}
+.brandrow .co{font-weight:800;font-size:1.05rem;letter-spacing:.2px}
+.brandrow .tag{color:#a7c6ef;font-size:.82rem;font-weight:500}
+.eyebrow{margin-top:22px;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);
+  padding:5px 12px;border-radius:999px;font-size:.78rem;font-weight:600;letter-spacing:.3px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 3px rgba(33,207,230,.3)}
+.masthead h1{margin-top:14px;font-size:clamp(1.7rem,5vw,2.5rem);font-weight:900;color:#fff}
+.masthead .sub{margin-top:7px;color:#b9cdf0;font-size:1rem;font-weight:500}
+
+/* KPI row */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:-30px;position:relative;z-index:3}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:16px 15px 15px;
+  box-shadow:var(--shadow)}
+.kpi .k-top{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:.78rem;font-weight:600}
+.kpi .k-ic{width:9px;height:9px;border-radius:3px}
+.kpi .k-val{margin-top:9px;font-size:clamp(1.5rem,4.5vw,2.05rem);font-weight:900;letter-spacing:-.5px;line-height:1}
+.kpi .k-note{margin-top:6px;color:var(--faint);font-size:.76rem;font-weight:500}
+.cyan{color:var(--cyan)} .violet{color:var(--violet)} .amber{color:var(--amber)}
+.bg-cyan{background:var(--cyan)} .bg-violet{background:var(--violet)} .bg-amber{background:var(--amber)} .bg-good{background:var(--good)}
+
+/* sections */
+section{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:11px;margin-bottom:15px}
+.sec-head h2{font-size:1.28rem;font-weight:800}
+.sec-head .pill{font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.2px}
+.pill.paid{background:var(--violet-soft);color:var(--violet)}
+.pill.meta{background:#e7efff;color:#2563eb}
+.pill.org{background:var(--good-soft);color:var(--good)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pill.meta{background:#13213f;color:#7aa7ff}}
+:root[data-theme="dark"] .pill.meta{background:#13213f;color:#7aa7ff}
+.lead{color:var(--muted);font-size:.95rem;margin:0 0 16px;max-width:65ch}
+
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:20px}
+.card + .card{margin-top:14px}
+
+.statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.statgrid .s{padding:4px 16px;border-inline-start:1px solid var(--border)}
+.statgrid .s:first-child{border:0;padding-inline-start:0}
+.statgrid .s .lbl{color:var(--muted);font-size:.8rem;font-weight:600}
+.statgrid .s .big{font-size:1.55rem;font-weight:900;margin-top:4px;letter-spacing:-.5px}
+.statgrid .s .sm{color:var(--faint);font-size:.75rem;margin-top:3px}
+
+/* breakdown bars */
+.brk{margin-top:20px}
+.brk h3{font-size:.95rem;font-weight:700;margin-bottom:12px;color:var(--fg)}
+.bar{display:grid;grid-template-columns:140px 1fr auto;align-items:center;gap:12px;margin:9px 0}
+.bar .bl{font-size:.9rem;font-weight:600;display:flex;align-items:center;gap:8px}
+.bar .bl .bd{width:10px;height:10px;border-radius:3px;flex:none}
+.track{height:12px;background:var(--surface-2);border-radius:999px;overflow:hidden;min-width:0}
+.fill{height:100%;border-radius:999px}
+.bar .bv{font-weight:800;font-size:.95rem;min-width:2.4em;text-align:start}
+@media (max-width:460px){.bar{grid-template-columns:120px 1fr auto;gap:8px}}
+
+/* table */
+.tbl-wrap{overflow-x:auto;margin-top:4px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:520px}
+th,td{padding:11px 12px;text-align:start}
+thead th{background:var(--surface-2);color:var(--muted);font-weight:700;font-size:.78rem;
+  white-space:nowrap;border-bottom:1px solid var(--border)}
+tbody td{border-bottom:1px solid var(--border)}
+tbody tr:last-child td{border-bottom:0}
+.tbl .cname{font-weight:700}
+.tbl .ctype{color:var(--faint);font-size:.76rem;font-weight:500}
+tfoot td{font-weight:800;border-top:2px solid var(--border-strong);background:var(--surface-2)}
+
+/* channel split cards */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.chan{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);
+  box-shadow:var(--shadow);padding:18px;position:relative;overflow:hidden}
+.chan::before{content:"";position:absolute;inset:0 auto 0 0;width:4px}
+.chan.g::before{background:var(--violet)} .chan.m::before{background:#2563eb}
+.chan .ch-t{font-weight:800;font-size:1rem;display:flex;align-items:center;gap:8px}
+.chan .ch-big{font-size:2rem;font-weight:900;margin-top:8px;letter-spacing:-1px}
+.chan .ch-sub{color:var(--muted);font-size:.84rem;margin-top:2px}
+.chan ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.chan li{display:flex;justify-content:space-between;font-size:.86rem;color:var(--muted);
+  border-top:1px dashed var(--border);padding-top:6px}
+.chan li b{color:var(--fg);font-weight:700}
+
+/* org note */
+.orgbox{display:flex;gap:14px;align-items:flex-start;background:var(--good-soft);
+  border:1px solid color-mix(in srgb,var(--good) 30%,transparent);border-radius:var(--r);padding:16px 18px}
+.orgbox .oi{font-size:1.3rem}
+.orgbox .ot b{color:var(--good)}
+
+/* caveats */
+.notes{margin-top:30px;background:var(--surface-2);border:1px solid var(--border);
+  border-radius:var(--r-sm);padding:16px 18px}
+.notes h3{font-size:.88rem;font-weight:700;margin-bottom:9px;color:var(--muted)}
+.notes ul{margin:0;padding-inline-start:18px;display:flex;flex-direction:column;gap:6px}
+.notes li{font-size:.82rem;color:var(--muted);line-height:1.5}
+.footer{margin-top:26px;text-align:center;color:var(--faint);font-size:.78rem}
+.footer .sep{opacity:.5;margin:0 7px}
+
+@media (max-width:640px){
+  .kpis{grid-template-columns:1fr 1fr;margin-top:-24px}
+  .statgrid{grid-template-columns:1fr 1fr;gap:14px 0}
+  .statgrid .s{padding-block:6px}
+  .statgrid .s:nth-child(odd){border:0;padding-inline-start:0}
+  .split{grid-template-columns:1fr}
+}
+
+/* standalone reset + full-width masthead (no artifact skeleton) */
+*{box-sizing:border-box}
+html{ -webkit-text-size-adjust:100%}
+body{margin:0}
+img{max-width:100%}
+.masthead{margin-inline:0!important}
+</style>
+</head>
+<body>
+
+<div dir="rtl">
+<header class="masthead">
+  <div class="mast-in">
+    <div class="brandrow">
+      <span class="logo-chip"><img src="makovki-logo.png" alt="מקובקי"></span>
+      <span>
+        <span class="co">מקובקי</span><br>
+        <span class="tag">מדידה וסריקת לייזר תלת־מימדית</span>
+      </span>
+    </div>
+    <span class="eyebrow"><span class="dot"></span>דוח ביצועים · קידום ממומן</span>
+    <h1>דוח קידום ממומן</h1>
+    <div class="sub">אוקטובר 2026 · 1–31/10 · גוגל אדס + מטא</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="kpis">
+    <div class="kpi">
+      <div class="k-top"><span class="k-ic bg-violet"></span>השקעה בגוגל אדס</div>
+      <div class="k-val num">5,929 ₪</div>
+      <div class="k-note">בשני קמפיינים פעילים</div>
+    </div>
+    <div class="kpi">
+      <div class="k-top"><span class="k-ic bg-cyan"></span>המרות בגוגל אדס</div>
+      <div class="k-val num">121</div>
+      <div class="k-note">חיוג · וואטסאפ · טפסים</div>
+    </div>
+    <div class="kpi">
+      <div class="k-top"><span class="k-ic bg-amber"></span>עלות ממוצעת להמרה</div>
+      <div class="k-val num">49 ₪</div>
+      <div class="k-note">בגוגל אדס</div>
+    </div>
+    <div class="kpi">
+      <div class="k-top"><span class="k-ic bg-good"></span>לידים ממטא</div>
+      <div class="k-val num">15</div>
+      <div class="k-note">טפסי Lead Ads בפייסבוק</div>
+    </div>
+  </div>
+
+  <!-- GOOGLE ADS -->
+  <section>
+    <div class="sec-head"><h2>גוגל אדס</h2><span class="pill paid">ממומן</span></div>
+    <p class="lead">ביצועי קמפייני הגוגל אדס באוקטובר: כמה הושקע, כמה גולשים הקליקו על המודעות,
+    ואילו פעולות יצירת קשר התקבלו.</p>
+
+    <div class="card">
+      <div class="statgrid">
+        <div class="s"><div class="lbl">עלות כוללת</div><div class="big num">5,929 ₪</div><div class="sm">01–31/10</div></div>
+        <div class="s"><div class="lbl">קליקים על המודעות</div><div class="big num">2,797</div><div class="sm num">מתוך 62,941 חשיפות</div></div>
+        <div class="s"><div class="lbl">שיעור הקלקה</div><div class="big num">4.44%</div><div class="sm num">עלות לקליק 2.12 ₪</div></div>
+        <div class="s"><div class="lbl">המרות</div><div class="big num">121</div><div class="sm num">עלות להמרה 49 ₪</div></div>
+      </div>
+
+      <div class="brk">
+        <h3>פילוח ההמרות לפי סוג פעולה</h3>
+        <div class="bar">
+          <span class="bl"><span class="bd bg-violet"></span>קליק לחיוג</span>
+          <span class="track"><span class="fill bg-violet" style="width:77.7%"></span></span>
+          <span class="bv num">94</span>
+        </div>
+        <div class="bar">
+          <span class="bl"><span class="bd bg-cyan"></span>לחיצת וואטסאפ</span>
+          <span class="track"><span class="fill bg-cyan" style="width:14.9%"></span></span>
+          <span class="bv num">18</span>
+        </div>
+        <div class="bar">
+          <span class="bl"><span class="bd bg-amber"></span>שליחת טופס</span>
+          <span class="track"><span class="fill bg-amber" style="width:5%"></span></span>
+          <span class="bv num">6</span>
+        </div>
+        <div class="bar">
+          <span class="bl"><span class="bd" style="background:var(--faint)"></span>צפיית המשך ביוטיוב</span>
+          <span class="track"><span class="fill" style="width:2.5%;background:var(--faint)"></span></span>
+          <span class="bv num">3</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="font-size:.98rem;font-weight:700;margin-bottom:12px">פירוט לפי קמפיין</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr>
+            <th>קמפיין</th><th>עלות</th><th>חשיפות</th><th>קליקים</th><th>CTR</th><th>המרות</th><th>עלות להמרה</th>
+          </tr></thead>
+          <tbody>
+            <tr>
+              <td><div class="cname">אדריכלים ומעצבי פנים</div><div class="ctype">רשת החיפוש</div></td>
+              <td class="num">4,715 ₪</td><td class="num">3,613</td><td class="num">247</td>
+              <td class="num">6.84%</td><td class="num">27</td><td class="num">174.66 ₪</td>
+            </tr>
+            <tr>
+              <td><div class="cname">PMAX</div><div class="ctype">Performance Max</div></td>
+              <td class="num">1,214 ₪</td><td class="num">59,328</td><td class="num">2,550</td>
+              <td class="num">4.30%</td><td class="num">94</td><td class="num">12.92 ₪</td>
+            </tr>
+          </tbody>
+          <tfoot><tr>
+            <td>סה״כ</td><td class="num">5,929 ₪</td><td class="num">62,941</td><td class="num">2,797</td>
+            <td class="num">4.44%</td><td class="num">121</td><td class="num">49.00 ₪</td>
+          </tr></tfoot>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANNEL SPLIT -->
+  <section>
+    <div class="sec-head"><h2>הפניות מהממומן לפי ערוץ</h2></div>
+    <div class="split">
+      <div class="chan g">
+        <div class="ch-t"><span class="violet">◆</span> גוגל אדס</div>
+        <div class="ch-big num">121</div>
+        <div class="ch-sub">פעולות יצירת קשר (המרות)</div>
+        <ul>
+          <li>קליק לחיוג <b class="num">94</b></li>
+          <li>לחיצת וואטסאפ <b class="num">18</b></li>
+          <li>שליחת טופס <b class="num">6</b></li>
+          <li>צפיית המשך ביוטיוב <b class="num">3</b></li>
+        </ul>
+      </div>
+      <div class="chan m">
+        <div class="ch-t"><span style="color:#2563eb">◆</span> מטא (פייסבוק / אינסטגרם)</div>
+        <div class="ch-big num">15</div>
+        <div class="ch-sub">לידים מאומתים (טפסי Lead Ads)</div>
+        <ul>
+          <li>כולם שליחות טופס מלאות <b>✓</b></li>
+          <li>מגיעים ישירות מהקמפיין <b>✓</b></li>
+          <li>עלות המדיה לא נכללת בדוח זה <b>—</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANIC -->
+  <section>
+    <div class="sec-head"><h2>לידים אורגניים</h2><span class="pill org">השלמה</span></div>
+    <div class="orgbox">
+      <div class="oi">🌱</div>
+      <div class="ot">מעבר לממומן, התקבלו באוקטובר גם <b>2 לידי טופס אורגניים</b> מהאתר (חיפוש אורגני בגוגל),
+      לצד מספר בודד של לחיצות חיוג/וואטסאפ אורגניות. מקובקי אינו מקבל שירות SEO, ולכן זהו נתון נלווה בלבד.</div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <div class="notes">
+    <h3>הערות על אופן המדידה</h3>
+    <ul>
+      <li>ההמרות בגוגל אדס כוללות בעיקר <b>קליקים לחיוג ולוואטסאפ</b> (כוונת פנייה), ו-6 שליחות טופס מלאות. קליק לכפתור אינו אישור ששיחה נענתה.</li>
+      <li>15 הלידים ממטא הם <b>שליחות טופס מלאות</b> מקמפייני Lead Ads בפייסבוק — ערוץ נפרד שאינו נכלל בחשבון גוגל אדס.</li>
+      <li>נתוני גוגל אדס ונתוני לחיצות הכפתורים באתר מודדים חלקית את אותם אירועים; הדוח מציג את ספירת גוגל אדס בלבד כדי לא לספור פעמיים.</li>
+      <li>שני הקמפיינים בגוגל אדס פעלו במגבלת תקציב (כ-72% מהחשיפות האפשריות לא נוצלו) — כלומר יש מרחב צמיחה בהגדלת התקציב.</li>
+    </ul>
+  </div>
+
+  <div class="footer">מקובקי · דוח קידום ממומן<span class="sep">•</span>אוקטובר 2026<span class="sep">•</span>הופק 01/11/2026</div>
+
+</div>
+</div>
+
+</body>
+</html>
